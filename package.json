@@ -1,0 +1,16 @@
+{
+  "name": "mern-crud-app",
+  "version": "1.0.0",
+  "description": "Advanced MERN Stack CRUD Application",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm start --prefix frontend\"",
+    "install-server": "npm install --prefix backend",
+    "install-client": "npm install --prefix frontend",
+    "install-all": "npm run install-server && npm run install-client",
+    "build": "npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
